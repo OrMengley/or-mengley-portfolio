@@ -19,4 +19,5 @@ export interface FeaturedProject {
   isFlagship?: boolean;
   imagePath?: string;
   caseStudyUrl?: string;
+  githubUrl?: string;
 }

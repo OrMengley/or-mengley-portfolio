@@ -1,68 +1,97 @@
 import * as React from 'react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { TK_CUSTOM_ADMIN_DATA } from '@/data/tkCustomAdminData';
-import { ArrowRight, ArrowDown } from 'lucide-react';
+import { Code2, Server, Layers, ShieldCheck } from 'lucide-react';
 
 export function Workflow() {
   const { workflowSteps } = TK_CUSTOM_ADMIN_DATA;
 
+  const implementationNotes = [
+    {
+      icon: <Code2 className="w-4 h-4 text-accent" aria-hidden="true" />,
+      title: 'Vue 3 Frontend Architecture',
+      description:
+        'Modular component hierarchy managing data tables, multi-field search forms, and view-level state across 10 administrative modules.',
+    },
+    {
+      icon: <Server className="w-4 h-4 text-accent" aria-hidden="true" />,
+      title: 'Golang REST API Integration',
+      description:
+        'Connected frontend screens to backend REST endpoints for inventory transfers, serialized sales checkout, and report queries.',
+    },
+    {
+      icon: <Layers className="w-4 h-4 text-accent" aria-hidden="true" />,
+      title: 'Serialized Hardware Tracking',
+      description:
+        'Supported searching purchases and sales by individual unit serial numbers or product catalog filters.',
+    },
+    {
+      icon: <ShieldCheck className="w-4 h-4 text-accent" aria-hidden="true" />,
+      title: 'Multi-Company Access Controls',
+      description:
+        'Role-based permission checks gating company settings, warehouse operations, and financial reporting views.',
+    },
+  ];
+
   return (
-    <section className="py-12 md:py-16 border-b border-border/60 bg-muted/20">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      data-project-theme="tk-custom-admin"
+      className="py-16 md:py-20 border-b border-border/60 bg-muted/20"
+    >
+      <div className="portfolio-container">
         <SectionHeading
-          eyebrow="System Architecture & Workflow"
-          title="End-to-End Business Flow"
-          description="Clean operational workflow showing how data flows across suppliers, purchases, inventory, sales, and analytics."
+          index="06"
+          eyebrow="System Workflow & Technical Implementation"
+          title="End-to-End Retail & Inventory Flow"
+          description="How operational data progresses across supplier setup, purchase receiving, multi-warehouse stock control, POS dispatch, and reporting."
         />
 
-        {/* Desktop Horizontal Workflow Steps */}
-        <div className="hidden lg:grid grid-cols-5 gap-4 mt-8 relative">
-          {workflowSteps.map((step, idx) => (
-            <div key={step.step} className="relative flex flex-col justify-between">
-              <div className="p-5 rounded-xl border border-border bg-card shadow-xs min-h-[200px] flex flex-col justify-between hover:border-accent/40 transition-colors">
-                <div>
-                  <span className="text-xs font-mono font-bold text-accent block mb-2">
+        {/* Responsive 5-Step Operational Workflow Grid */}
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 mt-10">
+          {workflowSteps.map((step) => (
+            <li
+              key={step.step}
+              className="p-6 rounded-2xl border border-border/90 bg-card shadow-xs flex flex-col justify-between hover:border-accent/40 transition-colors"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-accent/10 font-mono text-xs font-bold text-accent">
                     STEP {step.step}
                   </span>
-                  <h3 className="text-sm font-bold text-foreground">{step.title}</h3>
-                  <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
-                    {step.description}
-                  </p>
+                  <span className="font-mono text-xs text-muted-foreground">
+                    {step.step} / 05
+                  </span>
                 </div>
-              </div>
-
-              {idx < workflowSteps.length - 1 && (
-                <div className="absolute -right-3.5 top-1/2 -translate-y-1/2 z-10 w-7 h-7 rounded-full bg-card border border-border flex items-center justify-center text-accent shadow-xs">
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-
-        {/* Mobile / Tablet Vertical Workflow Steps */}
-        <div className="lg:hidden flex flex-col gap-4 mt-8">
-          {workflowSteps.map((step, idx) => (
-            <React.Fragment key={step.step}>
-              <div className="p-5 rounded-xl border border-border bg-card shadow-xs">
-                <span className="text-xs font-mono font-bold text-accent block mb-1">
-                  STEP {step.step}
-                </span>
                 <h3 className="text-base font-bold text-foreground">{step.title}</h3>
-                <p className="mt-2 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                   {step.description}
                 </p>
               </div>
-
-              {idx < workflowSteps.length - 1 && (
-                <div className="flex justify-center my-0.5">
-                  <div className="w-7 h-7 rounded-full bg-muted border border-border flex items-center justify-center text-accent">
-                    <ArrowDown className="w-3.5 h-3.5" />
-                  </div>
-                </div>
-              )}
-            </React.Fragment>
+            </li>
           ))}
+        </ol>
+
+        {/* Technical Implementation Summary */}
+        <div className="mt-10 pt-10 border-t border-border/60">
+          <h3 className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground mb-5">
+            {'Technical Implementation // Vue 3 & REST API Integration'}
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {implementationNotes.map((note) => (
+              <div
+                key={note.title}
+                className="p-5 rounded-xl border border-border/80 bg-card/90 shadow-xs"
+              >
+                <div className="flex items-center gap-2 mb-2">
+                  {note.icon}
+                  <h4 className="text-sm font-bold text-foreground">{note.title}</h4>
+                </div>
+                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  {note.description}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

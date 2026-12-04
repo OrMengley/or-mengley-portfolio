@@ -14,6 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://or-mengley-portfolio.vercel.app'
+  ),
   title: 'Or Mengley — Frontend Developer',
   description:
     'Frontend Developer specializing in React, Next.js, Firebase, and business applications.',

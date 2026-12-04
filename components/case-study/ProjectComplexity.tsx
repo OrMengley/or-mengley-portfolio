@@ -7,46 +7,50 @@ export function ProjectComplexity() {
     {
       title: 'Multi-Domain Business Logic Integration',
       description:
-        'Connecting sales, purchase orders, multi-warehouse stock movement, and financial accounts into a unified frontend user interface.',
+        'Connecting sales, purchase orders, multi-warehouse stock movement, and financial accounts into a unified Vue 3 frontend interface.',
     },
     {
       title: 'Multi-Company & Multi-Branch Hierarchy',
       description:
-        'Managing isolated company entities, branch configurations, and specific user permission groups within the single admin portal.',
+        'Managing isolated company entities, branch configurations, and specific user permission groups within a single administrative portal.',
     },
     {
-      title: 'Barcode & Serialized Item Management',
+      title: 'Product & Serialized Item Lookup',
       description:
-        'Implementing dual search workflows allowing hardware items to be dispatches or tracked by barcode scans or serial numbers.',
+        'Implementing search and selection workflows allowing hardware items to be tracked and dispatched by product catalog lookup or individual unit serial numbers.',
     },
     {
-      title: 'Financial & Loss Reporting Analytics',
+      title: 'Financial & Profit/Loss Reporting Views',
       description:
-        'Constructing complex data table representations for profit & loss statements, unpaid balances, supplier losses, and promotional discounts.',
+        'Constructing clear data table representations for profit & loss statements, unpaid balances, supplier losses, and promotional discounts.',
     },
   ];
 
   return (
-    <section className="py-12 md:py-16 border-b border-border/60">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      data-project-theme="tk-custom-admin"
+      className="py-16 md:py-20 border-b border-border/60"
+    >
+      <div className="portfolio-container">
         <SectionHeading
-          eyebrow="Technical & Domain Scope"
-          title="Why This Project Was Substantial"
-          description="Key engineering and business domain challenges tackled during frontend development."
+          index="03"
+          eyebrow="Challenges & Requirements"
+          title="Key Frontend Engineering & Domain Challenges"
+          description="Core operational requirements and interface challenges addressed while building the Vue 3 frontend."
         />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
           {complexityFactors.map((factor) => (
             <div
               key={factor.title}
-              className="flex items-start gap-4 p-6 rounded-2xl border border-border bg-card shadow-xs hover:border-accent/40 transition-colors"
+              className="flex items-start gap-4 p-6 rounded-2xl border border-border/90 bg-card shadow-xs hover:border-accent/40 transition-colors"
             >
-              <div className="p-2 rounded-lg bg-accent/10 text-accent shrink-0 mt-0.5">
-                <Check className="w-4 h-4" />
+              <div className="p-2.5 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
+                <Check className="w-4 h-4" aria-hidden="true" />
               </div>
               <div>
-                <h3 className="text-base font-bold text-foreground">{factor.title}</h3>
-                <p className="mt-2 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                <h3 className="text-base sm:text-lg font-bold text-foreground">{factor.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                   {factor.description}
                 </p>
               </div>

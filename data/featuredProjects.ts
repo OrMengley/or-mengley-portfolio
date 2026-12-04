@@ -103,7 +103,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'school-attendance-system',
     title: 'School Attendance Management System',
-    imagePath: '/attendance/login.png',
+    imagePath: '/attendance/dashboard.png',
     category: 'School Management / Attendance Management Web Application',
     role: 'Frontend Developer',
     myResponsibility:
@@ -203,7 +203,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'car-accessories-pos',
     title: 'Car Accessories POS',
-    imagePath: '/car_accessories/login.png',
+    imagePath: '/car_accessories/sale_ui.png',
     category: 'Point of Sale / Stock Management Web Application',
     role: 'Frontend Developer',
     myResponsibility:
@@ -211,6 +211,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description:
       'Next.js business application using Firebase and Cloudinary for day-to-day car accessories sales and stock management.',
     caseStudyUrl: '/projects/car-accessories-pos',
+    githubUrl: 'https://github.com/OrMengley/car-accessories-pos',
     architecture: [
       'Next.js application framework',
       'Firebase Firestore for application data',
