@@ -26,7 +26,7 @@ export const TK_CUSTOM_ADMIN_DATA = {
   role: 'Frontend Developer',
   teamSummary: '4 developers total (2 Frontend Developers, 2 Backend Developers)',
   frontendTech: ['Vue 3', 'REST API Integration'],
-  backendTech: ['Go Server API'],
+  backendTech: ['Golang REST API'],
   myResponsibility:
     'Responsible for frontend application development using Vue 3 and integration with backend REST APIs.',
   overview:
@@ -42,8 +42,8 @@ export const TK_CUSTOM_ADMIN_DATA = {
       description: 'Track inventory across multiple warehouses with stock transfer, adjustment, and archival workflows.',
     },
     {
-      title: 'Barcode & Serial Number Tracking',
-      description: 'Track purchases and sales by product barcode or individual unit serial number for high-value hardware items.',
+      title: 'Product & Serial Number Tracking',
+      description: 'Track purchases and sales by product catalog lookup or individual unit serial number for high-value hardware items.',
     },
     {
       title: 'Purchase & Sales Management',
@@ -78,7 +78,7 @@ export const TK_CUSTOM_ADMIN_DATA = {
     {
       step: '04',
       title: 'Sales & POS Dispatch',
-      description: 'Process customer sales via barcode scan or serial number selection with instant public invoice generation.',
+      description: 'Process customer sales via product lookup or serial number selection with instant public invoice generation.',
     },
     {
       step: '05',
@@ -92,9 +92,9 @@ export const TK_CUSTOM_ADMIN_DATA = {
     backendCount: 2,
     totalCount: 4,
     myRole: 'Frontend Developer (Vue 3 UI & REST API Integration)',
-    backendRole: 'Backend Developers (Go Server API & Database)',
+    backendRole: 'Backend Developers (Golang REST API & Database)',
     collaborationDesc:
-      'Worked closely with backend developers to design API payloads, manage authentication states, handle error states, and integrate complex business logic endpoints into the Vue 3 frontend application.',
+      'Worked closely with backend developers to align on API payloads, manage authentication states, handle error states, and integrate complex business logic endpoints into the Vue 3 frontend application.',
   },
 
   featureGroups: [
@@ -231,7 +231,40 @@ export const TK_CUSTOM_ADMIN_DATA = {
         '/tkcustom/findsalebysn.png',
       ],
       description:
-        'Sales order management with barcode-based product lookup and individual component serial number tracking.',
+        'Sales order management with product catalog lookup and individual component serial number tracking.',
     },
   ] as GalleryItem[],
+
+  takeaways: [
+    {
+      title: 'Vue 3 Component Architecture at Scale',
+      description:
+        'Structured reusable data tables, complex multi-step forms, and filterable views across 10 interconnected business modules.',
+    },
+    {
+      title: 'Multi-Warehouse & Serialized Inventory Logic',
+      description:
+        'Built frontend workflows capable of tracking individual hardware serial numbers across purchases, warehouse transfers, and customer sales.',
+    },
+    {
+      title: 'Cross-Team REST API Integration',
+      description:
+        'Collaborated in a 4-developer team (2 frontend, 2 backend) to integrate Vue 3 views with Golang REST API endpoints.',
+    },
+    {
+      title: 'Role-Based Multi-Branch Administration',
+      description:
+        'Implemented permission-aware navigation and operational screens supporting multi-company and multi-branch retail configurations.',
+    },
+    {
+      title: 'Financial & Reporting UI Presentation',
+      description:
+        'Designed clear tabular layouts for sales reports, purchase summaries, chart of accounts, and profit & loss statements.',
+    },
+    {
+      title: 'Practical Retail POS Usability',
+      description:
+        'Focused on responsive keyboard-friendly form inputs, fast serial number search, and printable public invoice links for daily shop operations.',
+    },
+  ],
 };

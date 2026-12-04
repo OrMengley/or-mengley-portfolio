@@ -1,71 +1,46 @@
 import * as React from 'react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { SCHOOL_ATTENDANCE_DATA } from '@/data/schoolAttendanceData';
-import { ArrowRight, ArrowDown } from 'lucide-react';
 
 export function SchoolAttendanceWorkflow() {
   const { workflowSteps } = SCHOOL_ATTENDANCE_DATA;
 
   return (
-    <section className="py-12 md:py-16 border-b border-border/60">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      data-project-theme="school-attendance"
+      className="py-16 md:py-20 border-b border-border/60 bg-muted/20"
+    >
+      <div className="portfolio-container">
         <SectionHeading
+          index="06"
           eyebrow="System Workflow"
-          title="End-to-End Operational Flow"
-          description="A sequential pipeline showing how schools, academic structures, enrollments, and attendance workflows interconnect."
+          title="End-to-End Academic & Attendance Flow"
+          description="Sequential 8-stage pipeline illustrating how authentication, school hierarchy configuration, classroom enrollment, and daily attendance tracking connect."
         />
 
-        {/* Desktop 4x2 Grid with Directional Flow */}
-        <div className="hidden md:grid grid-cols-4 gap-4 mt-8">
-          {workflowSteps.map((step, idx) => (
-            <div
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+          {workflowSteps.map((step) => (
+            <li
               key={step.step}
-              className="relative p-5 rounded-xl border border-border bg-card shadow-xs flex flex-col justify-between hover:border-accent/40 transition-colors"
+              className="p-6 rounded-2xl border border-border/90 bg-card shadow-xs flex flex-col justify-between hover:border-accent/40 transition-colors"
             >
               <div>
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-mono font-bold text-accent">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-accent/10 font-mono text-xs font-bold text-accent">
                     STEP {step.step}
                   </span>
-                  {idx < workflowSteps.length - 1 && (
-                    <ArrowRight className="w-3.5 h-3.5 text-muted-foreground/50" />
-                  )}
+                  <span className="font-mono text-xs text-muted-foreground">
+                    {step.step} / 08
+                  </span>
                 </div>
-                <h3 className="text-sm font-bold text-foreground">{step.title}</h3>
-                <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
+                <h3 className="text-base font-bold text-foreground">{step.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                   {step.description}
                 </p>
               </div>
-            </div>
+            </li>
           ))}
-        </div>
-
-        {/* Mobile / Vertical Workflow Steps */}
-        <div className="md:hidden flex flex-col gap-3 mt-8">
-          {workflowSteps.map((step, idx) => (
-            <React.Fragment key={step.step}>
-              <div className="p-4 rounded-xl border border-border bg-card shadow-xs">
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-xs font-mono font-bold text-accent">
-                    STEP {step.step}
-                  </span>
-                </div>
-                <h3 className="text-sm font-bold text-foreground">{step.title}</h3>
-                <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">
-                  {step.description}
-                </p>
-              </div>
-
-              {idx < workflowSteps.length - 1 && (
-                <div className="flex justify-center my-0.5">
-                  <div className="w-6 h-6 rounded-full bg-muted border border-border flex items-center justify-center text-accent">
-                    <ArrowDown className="w-3 h-3" />
-                  </div>
-                </div>
-              )}
-            </React.Fragment>
-          ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

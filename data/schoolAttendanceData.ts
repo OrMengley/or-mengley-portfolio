@@ -75,7 +75,7 @@ export const SCHOOL_ATTENDANCE_DATA = {
     {
       title: 'Attendance Workflows',
       description:
-        'Dedicated teacher check-in and check-out tracking with real-time logging and historical attendance reporting.',
+        'Dedicated teacher check-in and check-out tracking with attendance logging and historical attendance reporting.',
     },
     {
       title: 'Role-Based Access Control',
@@ -366,12 +366,12 @@ export const SCHOOL_ATTENDANCE_DATA = {
     },
     {
       id: 'attendance-records',
-      title: 'Attendance Records & History',
+      title: 'Attendance Records & Classroom Roster',
       category: 'Reports & Logs',
       description:
-        'Historical attendance log viewer providing date-range filtering, classroom breakdowns, and student-level summaries.',
-      src: '/attendance/dashboard.png',
-      images: ['/attendance/dashboard.png'],
+        'Classroom attendance log and student roster viewer providing classroom breakdowns, enrollment status, and student-level attendance summaries.',
+      src: '/attendance/classroomst.png',
+      images: ['/attendance/classroomst.png', '/attendance/classroomdetail.png'],
     },
   ] as GallerySlot[],
 
@@ -392,9 +392,9 @@ export const SCHOOL_ATTENDANCE_DATA = {
         'Building multi-step enrollment interfaces with relationship validations to ensure students and teachers are properly assigned to active academic terms.',
     },
     {
-      title: 'Teacher Attendance & Real-Time Logging',
+      title: 'Teacher Attendance Check-In & Check-Out Logging',
       description:
-        'Crafting responsive, high-speed attendance forms with immediate visual feedback so teachers can quickly mark classroom check-ins and check-outs without friction.',
+        'Crafting responsive attendance forms with clear visual feedback so teachers can record classroom check-ins and check-outs accurately.',
     },
     {
       title: 'API-Driven Frontend & Token State',

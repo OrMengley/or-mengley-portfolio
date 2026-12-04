@@ -7,38 +7,43 @@ export function SchoolAttendanceFeatures() {
   const { featureGroups } = SCHOOL_ATTENDANCE_DATA;
 
   return (
-    <section className="py-12 md:py-16 border-b border-border/60 bg-muted/20">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      data-project-theme="school-attendance"
+      className="py-16 md:py-20 border-b border-border/60"
+    >
+      <div className="portfolio-container">
         <SectionHeading
-          eyebrow="Core Functional Modules"
+          index="05"
+          eyebrow="Key Features & Functional Scope"
           title="6 Core Feature Domains"
-          description="Detailed breakdown of business features implemented across the frontend interface."
+          description="Detailed breakdown of school administration, classroom enrollment, and attendance features implemented across the React frontend."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
           {featureGroups.map((group) => (
             <div
               key={group.groupName}
-              className="p-6 rounded-2xl border border-border bg-card shadow-xs flex flex-col justify-between hover:border-accent/40 transition-colors"
+              className="p-6 rounded-2xl border border-border/90 bg-card shadow-xs flex flex-col justify-between hover:border-accent/40 transition-colors"
             >
               <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <LayoutGrid className="w-4 h-4 text-accent" />
-                  <h3 className="text-base font-bold text-foreground tracking-tight">
+                <div className="flex items-center gap-2.5 mb-2">
+                  <LayoutGrid className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />
+                  <h3 className="text-base sm:text-lg font-bold text-foreground tracking-tight">
                     {group.groupName}
                   </h3>
                 </div>
-                <p className="text-xs text-muted-foreground mb-4">
-                  {group.description}
-                </p>
+                <p className="text-sm text-muted-foreground mb-4">{group.description}</p>
 
-                <div className="space-y-2 pt-2 border-t border-border/40">
+                <div className="space-y-2.5 pt-3 border-t border-border/50">
                   {group.items.map((item) => (
                     <div
                       key={item}
-                      className="flex items-start gap-2 text-xs text-foreground p-2 rounded-lg bg-muted/40 border border-border/40"
+                      className="flex items-start gap-2 text-xs sm:text-sm text-foreground p-2.5 rounded-xl bg-muted/40 border border-border/50"
                     >
-                      <CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" />
+                      <CheckCircle2
+                        className="w-4 h-4 text-accent shrink-0 mt-0.5"
+                        aria-hidden="true"
+                      />
                       <span className="leading-snug">{item}</span>
                     </div>
                   ))}

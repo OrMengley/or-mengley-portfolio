@@ -206,6 +206,32 @@ export function TailwindIcon({ className = 'w-7 h-7', size }: IconProps) {
   );
 }
 
+export function CloudinaryIcon({ className = 'w-7 h-7', size }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 32 32"
+      className={className}
+      style={size ? { width: size, height: size } : undefined}
+      fill="none"
+    >
+      <path
+        d="M23.5 23.5H9.5C6.46 23.5 4 21.04 4 18C4 15.32 5.92 13.09 8.47 12.6C9.42 8.82 12.83 6 16.9 6C21.7 6 25.6 9.9 25.6 14.7C25.6 14.94 25.58 15.17 25.56 15.4C27.24 16.12 28.4 17.79 28.4 19.73C28.4 22.14 26.2 23.5 23.5 23.5Z"
+        fill="#3448C5"
+        fillOpacity="0.16"
+        stroke="#3448C5"
+        strokeWidth="1.75"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M12.5 18.5V15.5M16 18.5V13.5M19.5 18.5V16.5"
+        stroke="#3448C5"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 export function GithubIcon({ className = 'w-4 h-4', size }: IconProps) {
   return (
     <svg

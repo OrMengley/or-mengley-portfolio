@@ -18,11 +18,11 @@ export function Section({
   return (
     <section
       id={id}
-      className={`py-16 md:py-24 transition-colors ${
-        mutedBg ? 'bg-muted/40 border-y border-border/40' : 'bg-background'
+      className={`py-20 md:py-28 lg:py-32 transition-colors ${
+        mutedBg ? 'bg-muted/45 border-y border-border/60' : 'bg-background'
       } ${className}`}
     >
-      <div className={`max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 ${containerClassName}`}>
+      <div className={`portfolio-container ${containerClassName}`}>
         {children}
       </div>
     </section>

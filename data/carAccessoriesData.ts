@@ -56,6 +56,7 @@ export const CAR_ACCESSORIES_DATA = {
   businessContext: 'Internal web application for a car accessories business owner and small sales team',
   frontendTech: ['Next.js'],
   cloudTech: ['Firebase Firestore', 'Firebase Authentication', 'Cloudinary'],
+  githubUrl: 'https://github.com/OrMengley/car-accessories-pos',
   myResponsibility:
     'I worked on the frontend application using Next.js, integrating Firestore for business data, Firebase Authentication for user access, and Cloudinary for product image storage.',
 
@@ -311,12 +312,16 @@ export const CAR_ACCESSORIES_DATA = {
   gallerySlots: [
     {
       id: 'login-auth',
-      title: '1. Login',
+      title: '1. Login & Operational Overview',
       category: 'User Access',
       description:
-        'User login interface utilizing Firebase Authentication for internal business access and sessions.',
+        'User login interface utilizing Firebase Authentication for internal business access, followed by the main operational dashboard views.',
       src: '/car_accessories/login.png',
-      images: ['/car_accessories/login.png'],
+      images: [
+        '/car_accessories/login.png',
+        '/car_accessories/dashboard.png',
+        '/car_accessories/dashboard_2.png',
+      ],
     },
     {
       id: 'product-mgmt',
@@ -341,7 +346,7 @@ export const CAR_ACCESSORIES_DATA = {
       title: '4. Stock Management',
       category: 'Inventory Control',
       description:
-        'Stock monitoring interface providing visibility into current stock quantities and inventory updates.',
+        'Stock monitoring interface providing visibility into current stock quantities, batch stock, warehouse transfers, and purchase stock entries.',
       src: '/car_accessories/iventory_page.png',
       images: [
         '/car_accessories/iventory_page.png',
@@ -349,6 +354,7 @@ export const CAR_ACCESSORIES_DATA = {
         '/car_accessories/stock_movement_tracking.png',
         '/car_accessories/stock_transfer_page.png',
         '/car_accessories/create_transfer_stock.png',
+        '/car_accessories/create_purchase.png',
       ],
     },
     {
